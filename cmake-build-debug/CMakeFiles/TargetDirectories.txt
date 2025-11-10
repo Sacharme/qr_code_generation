@@ -1,0 +1,3 @@
+C:/Users/Sacha Kefif/CLionProjects/qr_code_generation/cmake-build-debug/CMakeFiles/qr_code_generation.dir
+C:/Users/Sacha Kefif/CLionProjects/qr_code_generation/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Sacha Kefif/CLionProjects/qr_code_generation/cmake-build-debug/CMakeFiles/rebuild_cache.dir

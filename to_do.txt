@@ -1,0 +1,20 @@
+
+completer le format information qui est en violet (Bose-Chaudhuri-Hocquenghem)
+
+mettre les données binaire dans l'affichage du code
+
+ajouter la taille du correction paterne qui se repete apres le 4 dans int total_donnes[8 * NOMBRE_MAX_CARACTERES + 4] dans utilitaires.h
+
+remplir le tableau de donnes int total_donnes
+
+après avoir mis les données, mettre 0 0 0 0
+
+suite des datas du code
+
+faire les alignement pattern pour les versions 7 et au dessus
+
+version informations pour les versions 7 et au dessus
+
+https://www.youtube.com/watch?v=ZizmvuZ3EFk&t=195s
+https://www.youtube.com/watch?v=w5ebcowAJD8
+https://www-igm.univ-mlv.fr/~dr/XPOSE2011/QRCode/description.html
